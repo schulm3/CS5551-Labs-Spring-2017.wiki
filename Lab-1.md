@@ -24,4 +24,4 @@ Create GitHub Account. Create a repository in remote Github. Clone it to local m
 
 **Solution:**
 
-You're looking at it.
+https://github.com/schulm3/CS5551-Labs-Spring-2017
