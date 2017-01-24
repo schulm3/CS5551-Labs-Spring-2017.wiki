@@ -10,6 +10,10 @@ Chat application:A user can create an account and add friends using their mobile
 
 Create ZenHubTool Account. Create a board, 3 iterations, at least 5 tasks and show the analytics graph.
 
+**Solution:**
+
+https://github.com/schulm3/CS5551-Labs-Spring-2017/tree/master/lab1/documentation
+
 **Question 3:**
 
 Create Wiki page. Create a wiki page for your lab assignment through Github.
