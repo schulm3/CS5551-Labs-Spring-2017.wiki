@@ -6,6 +6,10 @@
 
 Chat application:A user can create an account and add friends using their mobile number or email id. User can chat with any individual from his friends list, User can also create groups and invite his friends to join the group. In addition to that, media like images, video, location can be shared with friends and group
 
+**Solution:**
+https://github.com/schulm3/CS5551-Labs-Spring-2017/tree/master/lab1/documentation
+chat.png
+
 **Question 2:**
 
 Create ZenHubTool Account. Create a board, 3 iterations, at least 5 tasks and show the analytics graph.
@@ -13,6 +17,9 @@ Create ZenHubTool Account. Create a board, 3 iterations, at least 5 tasks and sh
 **Solution:**
 
 https://github.com/schulm3/CS5551-Labs-Spring-2017/tree/master/lab1/documentation
+milestones.png
+tasks.png
+board.png
 
 **Question 3:**
 
