@@ -5,3 +5,5 @@ Create an Android Application that uses any API of choice from the following pag
 
 
 The app must have a login page, registration page and on successful login it must take the user to the application interaction page
+
+![](https://github.com/schulm3/CS5551-Labs-Spring-2017/blob/master/lab4/Documentation/signIn.png)
