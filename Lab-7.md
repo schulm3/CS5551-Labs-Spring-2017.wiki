@@ -7,3 +7,5 @@ Complete the following tasks with Ionic Framework:
 3.Also create a mobile application related to your project. Application should have good UI/UX. Design a good UI using a wireframe tool. 
 
 4.Write at least 3 unit test cases related to your application.
+
+![](http://github.com/schulm3/CS5551-Labs-Spring-2017/lab7/documentation/signIn)
