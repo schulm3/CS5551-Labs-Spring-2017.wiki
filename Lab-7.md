@@ -8,4 +8,4 @@ Complete the following tasks with Ionic Framework:
 
 4.Write at least 3 unit test cases related to your application.
 
-![](http://github.com/schulm3/CS5551-Labs-Spring-2017/lab7/tree/master/documentation/signIn.PNG)
+https://github.com/schulm3/CS5551-Labs-Spring-2017/blob/master/lab7/documentation/signIn.PNG
